@@ -676,10 +676,6 @@ aponte `--data-dir` para a cópia local.
 .\.venv\Scripts\python.exe -m src --windows 50
 ```
 
-Usei o caminho direto do interpretador em vez de ativar o ambiente porque a
-política de execução do PowerShell costuma bloquear o `Activate.ps1`. Para
-ativar mesmo assim: `Set-ExecutionPolicy -Scope Process RemoteSigned`.
-
 ### No Google Colab
 
 Monte o Drive **numa célula do notebook** — a opção `--mount-drive` falha
