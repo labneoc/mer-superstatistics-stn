@@ -34,7 +34,7 @@ Para o mapa puramente estrutural do pacote, veja [src/README.md](src/README.md).
   - [4.9 Figuras](#49-figuras) — catálogo das figuras do TCC
   - [4.10 Orquestração](#410-orquestração) — a ordem em que tudo é executado
 - **[5. Saídas](#5-saídas)** — colunas do CSV e arquivos gerados
-- **[6. Execução](#6-execução)** — instalação, teste rápido e comandos prontos
+- **[6. Execução](#6-execução)** — instalação e comandos prontos
   - [Acessando os dados (Google Drive)](#acessando-os-dados-google-drive) — **leia antes de rodar localmente**
 - **[7. Correspondência entre o TCC e o código](#7-correspondência-entre-o-tcc-e-o-código)** — tabela seção do capítulo → arquivo
 - **[8. Referências](#8-referências)** — dataset
@@ -626,16 +626,6 @@ Todas as figuras da Seção 4.9 em PNG, 150 dpi.
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
-
-### Teste rápido, sem o dataset real
-
-[scripts/teste_sintetico.py](scripts/teste_sintetico.py) gera um mini-dataset
-superestatístico artificial (com $\nu$ verdadeiro = 4 por construção), roda o
-pipeline inteiro e grava tudo em `saida_teste/`. Serve para conferir a instalação:
-
-```powershell
-.\.venv\Scripts\python.exe scripts\teste_sintetico.py
 ```
 
 ### Acessando os dados (Google Drive)
